@@ -258,13 +258,34 @@ body[data-page="projets"] .site-footer .text-link:hover { border-bottom-color: v
 .project-detail-reverse .detail-art { order: 2; }
 .detail-art { position: relative; min-height: 330px; overflow: hidden; display: grid; place-items: center; }
 .detail-art-peach { background: #f1e5da; }
-.stage-report { min-height: 330px; display: block; border: 1px solid var(--rose-mid); border-radius: 12px; background: #fffefa; }
-.stage-report-frame { width: 100%; height: 328px; display: block; border: 0; background: #fffefa; }
-.stage-report-frame p { padding: 16px; color: #707a73; font-size: 12px; }
-.stage-report-frame a, .stage-report-link { color: var(--rose-accent); }
-.stage-report-link { margin: 10px 0 2px; display: inline-flex; gap: 6px; border-bottom: 1px solid var(--rose-mid); font-size: 11px; text-decoration: none; }
-.stage-report-link:hover { border-bottom-color: var(--rose-hover); color: var(--rose-hover); }
-.stage-report-link:focus-visible { outline: 3px solid var(--rose-accent); outline-offset: 4px; }
+.stage-report { min-height: 330px; display: block; border: 1px solid var(--rose-mid); border-radius: 12px; background: #f1e5da; }
+.stage-report-toggle { min-height: 330px; padding: 24px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 14px; cursor: pointer; list-style: none; text-align: center; }
+.stage-report-toggle::-webkit-details-marker { display: none; }
+.stage-report-toggle::marker { content: ""; }
+.stage-report-toggle:focus-visible { outline: 3px solid var(--rose-accent); outline-offset: -5px; }
+.stage-report-toggle > img { width: min(86%, 340px); max-height: 90px; object-fit: contain; }
+.stage-report-copy { display: grid; gap: 5px; }
+.stage-report-company { color: #536f80; font-size: 10px; font-weight: 600; letter-spacing: .14em; }
+.stage-report-title { color: var(--rose-accent); font-family: var(--serif); font-size: 20px; }
+.stage-report-action { width: 80px; height: 80px; flex: 0 0 80px; padding: 2px; display: flex; align-items: center; justify-content: center; gap: 2px; border: 1px solid var(--rose-mid); border-radius: 50%; background: rgba(255, 255, 255, .28); color: var(--rose-accent); font-size: 8.5px; line-height: 1.15; text-align: center; transition: border-color .2s ease, background-color .2s ease; }
+.stage-report-open-label, .stage-report-close-label { white-space: nowrap; }
+.stage-report-arrow { display: grid; place-items: center; flex: 0 0 auto; color: var(--rose-accent); font-size: 18px; line-height: 1; transition: transform .25s ease, color .2s ease; }
+.stage-report-toggle:hover .stage-report-action { border-color: var(--rose-accent); background: rgba(255, 255, 255, .65); }
+.stage-report-close-label, .stage-report[open] .stage-report-open-label { display: none; }
+.stage-report[open] .stage-report-close-label { display: inline; }
+.stage-report[open] .stage-report-toggle { min-height: 104px; padding: 9px 18px; flex-direction: row; justify-content: space-between; gap: 12px; border-bottom: 1px solid var(--rose-mid); text-align: left; }
+.stage-report[open] .stage-report-toggle > img { width: min(34%, 150px); max-height: 48px; }
+.stage-report[open] .stage-report-copy { flex: 1; }
+.stage-report[open] .stage-report-title { font-size: 16px; }
+.stage-report[open] .stage-report-action { width: 80px; height: 80px; flex-basis: 80px; padding: 2px; }
+.stage-report[open] .stage-report-arrow { transform: rotate(180deg); }
+.stage-report-viewer { padding: 13px; }
+.stage-report-frame { width: 100%; height: 370px; display: block; border: 1px solid var(--rose-mid); border-radius: 8px; background: #fff; }
+.stage-report[open] .stage-report-viewer { animation: stage-report-open .28s ease-out both; }
+@keyframes stage-report-open {
+  from { opacity: 0; clip-path: inset(0 0 100%); transform: translateY(-8px); }
+  to { opacity: 1; clip-path: inset(0); transform: translateY(0); }
+}
 .project-preview { min-width: 0; }
 .project-gallery-viewport { position: relative; width: 100%; min-height: 250px; aspect-ratio: 1.3; overflow: hidden; border: 1px solid var(--rose-mid); border-radius: 9px; background: #0d1117; }
 .project-gallery-slide { position: absolute; inset: 0; margin: 0; }
@@ -385,8 +406,6 @@ body[data-page="synthese"] .site-footer .text-link:hover { border-bottom-color: 
   .intro-inner { grid-template-columns: .55fr 1.5fr .2fr; gap: 15px; }
   .project-detail, .project-detail-reverse { gap: 35px; }
   .detail-art { min-height: 280px; }
-  .stage-report { min-height: 278px; }
-  .stage-report-frame { height: 276px; }
   .contact-copy { padding: 35px; }
   .contact-details { padding: 35px 28px; }
 }
@@ -437,8 +456,14 @@ body[data-page="synthese"] .site-footer .text-link:hover { border-bottom-color: 
   .project-detail, .project-detail-reverse { padding-block: 25px 35px; grid-template-columns: 1fr; gap: 25px; }
   .project-detail-reverse .detail-art { order: 0; }
   .detail-art { min-height: 250px; }
-  .stage-report { min-height: 248px; }
-  .stage-report-frame { height: 246px; }
+  .stage-report, .stage-report-toggle { min-height: 250px; }
+  .stage-report[open] .stage-report-toggle { min-height: 94px; padding: 9px 12px; gap: 8px; }
+  .stage-report[open] .stage-report-toggle > img { width: min(27%, 105px); }
+  .stage-report[open] .stage-report-title { font-size: 14px; }
+  .stage-report-action { width: 78px; height: 78px; flex-basis: 78px; padding: 2px; font-size: 8px; }
+  .stage-report-arrow { font-size: 17px; }
+  .stage-report[open] .stage-report-action { width: 78px; height: 78px; flex-basis: 78px; padding: 2px; }
+  .stage-report-frame { height: 300px; }
   .detail-copy h2 { font-size: 27px; }
   .project-facts div { grid-template-columns: 105px 1fr; }
   .contact-panel { grid-template-columns: 1fr; }
@@ -449,6 +474,8 @@ body[data-page="synthese"] .site-footer .text-link:hover { border-bottom-color: 
 
 @media (prefers-reduced-motion: reduce) {
   .cursor-trail { display: none; }
+  .stage-report-arrow { transition: none; }
+  .stage-report[open] .stage-report-viewer { animation: none; }
   html.home-arrival body[data-page="home"] .site-header,
   html.home-arrival body[data-page="home"] .hero-copy > *,
   html.home-arrival body[data-page="home"] .hero-art,
