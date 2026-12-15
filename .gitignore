@@ -1,0 +1,13 @@
+# Fichiers propres aux IDE
+.idea/
+
+# Fichiers système
+.DS_Store
+Thumbs.db
+Desktop.ini
+__MACOSX/
+
+# Fichiers temporaires
+*.tmp
+*.swp
+*~

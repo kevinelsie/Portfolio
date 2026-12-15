@@ -336,7 +336,7 @@ body[data-page="contact"] { --cursor-trail-color: #6f8fa5; --contact-blue: #6f8f
 .contact-page .page-end-link .text-link, .contact-page ~ .site-footer .text-link { border-bottom-color: #b7cbd7; color: var(--contact-blue); }
 .contact-page .page-end-link .text-link:hover, .contact-page ~ .site-footer .text-link:hover { border-bottom-color: var(--contact-blue); color: var(--contact-blue-dark); }
 
-body[data-page="synthese"] .interior-page { width: min(1480px, calc(100% - 64px)); }
+body[data-page="synthese"] .interior-page { width: min(1360px, calc(100% - 64px)); }
 .synthesis-page-heading { margin-bottom: 30px; display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: start; gap: 30px; }
 .synthesis-page-heading .page-title { max-width: 760px; margin-bottom: 0; }
 .synthesis-page .page-title .eyebrow, .synthesis-page .page-title h1 em { color: var(--synthesis-accent); }
@@ -361,11 +361,11 @@ body[data-page="synthese"] .interior-page { width: min(1480px, calc(100% - 64px)
 .synthesis-table .synthesis-domain-5 { --domain-bg: #eee9f5; --domain-text: #7960a7; --domain-mark: #eee9f7; }
 .synthesis-table .synthesis-domain-6 { --domain-bg: #e3f2f1; --domain-text: #25817f; --domain-mark: #e1f2f1; }
 .synthesis-table thead th { text-align: center; }
-.synthesis-table .synthesis-domain { height: 82px; padding: 8px 5px; background: var(--domain-bg); color: var(--domain-text); font-size: 10px; font-weight: 700; line-height: 1.3; vertical-align: middle; }
+.synthesis-table .synthesis-domain { height: 72px; padding: 7px 4px; background: var(--domain-bg); color: var(--domain-text); font-size: 10px; font-weight: 700; line-height: 1.3; vertical-align: middle; }
 .synthesis-table .synthesis-project-heading { padding: 9px 8px; background: #fffefa; color: #56665c; font-size: 10px; text-align: left; vertical-align: bottom; }
 .synthesis-table .synthesis-period-heading { padding: 9px 4px; background: #fffefa; color: #56665c; font-size: 9px; vertical-align: middle; }
-.synthesis-table .synthesis-skill { height: 205px; padding: 8px 2px 9px; background: #fffefa; vertical-align: bottom; }
-.synthesis-skill-label { width: max-content; max-width: 165px; height: 165px; margin-inline: auto; margin-left: auto; margin-right: auto; display: block; color: #303632; font-size: 9px; font-weight: 600; line-height: 1.25; text-align: left; writing-mode: vertical-rl; transform: rotate(180deg); }
+.synthesis-table .synthesis-skill { height: 175px; padding: 7px 2px 8px; background: #fffefa; vertical-align: bottom; }
+.synthesis-skill-label { width: max-content; max-width: 140px; height: 140px; margin-inline: auto; margin-left: auto; margin-right: auto; display: block; color: #303632; font-size: 9px; font-weight: 600; line-height: 1.25; text-align: left; writing-mode: vertical-rl; transform: rotate(180deg); }
 .synthesis-skill-code { display: block; margin-top: 6px; color: var(--domain-text); font-size: 9px; font-weight: 600; }
 .synthesis-table tbody th[scope="row"] { min-width: 0; padding: 9px 8px; color: #354139; font-size: 10px; font-weight: 600; vertical-align: middle; }
 .synthesis-table tbody td { padding: 8px 2px; text-align: center; vertical-align: middle; }
