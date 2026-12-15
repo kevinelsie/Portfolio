@@ -385,6 +385,8 @@ body[data-page="synthese"] .site-footer .text-link:hover { border-bottom-color: 
   .intro-inner { grid-template-columns: .55fr 1.5fr .2fr; gap: 15px; }
   .project-detail, .project-detail-reverse { gap: 35px; }
   .detail-art { min-height: 280px; }
+  .stage-report { min-height: 278px; }
+  .stage-report-frame { height: 276px; }
   .contact-copy { padding: 35px; }
   .contact-details { padding: 35px 28px; }
 }
