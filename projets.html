@@ -6,7 +6,7 @@
   <meta name="theme-color" content="#f7f7f2">
   <meta name="description" content="Projets scolaires et expériences de stage de Prénom Nom.">
   <title>Mes projets</title>
-  <link rel="stylesheet" href="assets/style.css">
+  <link rel="stylesheet" href="assets/style.css?v=20261217-2310">
   <script src="assets/cursor-trail.js" defer></script>
   <script src="assets/project-gallery.js" defer></script>
 </head>
@@ -30,6 +30,24 @@
     </section>
 
     <section class="project-detail-list" aria-label="Projets scolaires et professionnels">
+      <article class="project-detail project-detail-reverse" id="projet-truenas">
+        <div class="detail-art truenas-art">
+          <iframe class="truenas-procedure-frame" src="documents/screen_projet/TrueNas/Procédure_TrueNAS.pdf" title="Aperçu de la procédure d’installation de TrueNAS" loading="lazy">
+            <p>Votre navigateur ne peut pas afficher ce PDF. <a href="documents/screen_projet/TrueNas/Procédure_TrueNAS.pdf">Ouvrir la procédure TrueNAS</a>.</p>
+          </iframe>
+        </div>
+        <div class="detail-copy">
+          <p class="eyebrow">Projet scolaire · février 2026</p>
+          <h2>Déploiement d’un serveur NAS avec TrueNAS (RAID 1)</h2>
+          <p class="detail-lead">J’ai déployé et configuré un serveur de stockage avec TrueNAS, mis en place une gestion des droits d’accès selon le principe du moindre privilège, puis rédigé une procédure pour expliquer son installation.</p>
+          <dl class="project-facts">
+            <div><dt>Objectif</dt><dd>Mettre en place un serveur NAS redondant (RAID 1) et documenter les étapes nécessaires à son installation et à la sécurisation des accès.</dd></div>
+            <div><dt>Réalisation</dt><dd>Création d’une machine virtuelle sous TrueNAS, mise en place d’un stockage en miroir pour la sécurité des données, création d’un partage réseau et gestion des utilisateurs avec des droits différents selon les comptes.</dd></div>
+            <div><dt>Livrable</dt><dd>Une procédure d’installation et de configuration du serveur TrueNAS, de son RAID 1, du partage réseau et des droits d’accès.</dd></div>
+          </dl>
+          <div class="tag-row"><span>TrueNAS</span><span>RAID 1</span><span>Gestion des droits</span><span>Serveur NAS</span><span>Déploiement</span><span>Documentation technique</span></div>
+        </div>
+      </article>
       <article class="project-detail" id="projet-ecole">
         <div class="project-preview">
           <div class="project-gallery" data-project-gallery role="region" aria-label="Diaporama des captures du projet Cyber4All">
@@ -78,12 +96,12 @@
         </div>
       </article>
       <article class="project-detail project-detail-reverse" id="projet-stage">
-        <details class="detail-art detail-art-peach stage-report">
+        <div class="detail-art detail-art-peach stage-report">
           <summary class="stage-report-toggle">
             <img src="documents/screen_projet/Stock2Com/Stock2Com.png" alt="Logo de l’entreprise STOCK2COM">
             <span class="stage-report-copy"><span class="stage-report-company">STOCK2COM</span><span class="stage-report-title">Compte-rendu de stage</span></span>
           </summary>
-        </details>
+        </div>
         <div class="detail-copy">
           <p class="eyebrow">Stage · STOCK2COM · 18 mai – 26 juin 2026</p>
           <h2>Évolutions d’applications web</h2>
